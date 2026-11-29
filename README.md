@@ -278,6 +278,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+- [Evolving Profile](https://github.com/ccygod/evolving-profile) - Local-first AI Memory OS & live-reloading MCP server with 5D conditional preferences (guardrails & exceptions), 3-layer scenario summaries, bi-temporal entity graph, tiered Recall/Research, agent process memory & live Prompt Journey trace UI (MIT, 0 bytes to cloud).
 ## ⚡ <a name="cloud-platforms"></a>Cloud Platforms
 
 > Cloud platform service integration. Enables management and interaction with cloud infrastructure and services.
